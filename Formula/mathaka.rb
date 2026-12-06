@@ -1,24 +1,24 @@
 class Mathaka < Formula
-  desc "Fast single-binary local memory engine unifying T3 Code, Codex CLI, Antigravity, and Claude Code"
+  desc "Fast single-binary local memory engine unifying T3 Code, Codex CLI, Antigravity, Claude Code, and Gemini Web"
   homepage "https://github.com/fivetwentythree/mathaka"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/fivetwentythree/mathaka/releases/download/v#{version}/mathaka-aarch64-apple-darwin.tar.gz"
-      sha256 "01e5398d5dac054e513cee3ee665611343056b03bc8d679a0079ce4b9e6ffc0a"
+      sha256 "1478bd2a054f2162c980a547af341e6d4265436a6bc1252f2e08ce45ce094fb7"
     end
     on_intel do
       url "https://github.com/fivetwentythree/mathaka/releases/download/v#{version}/mathaka-x86_64-apple-darwin.tar.gz"
-      sha256 "4fe0b8451bcf901ae182ebe378357cd1776b630575888b689504a1bb670036bd"
+      sha256 "9bd2174143e35eb79dd732ef149216077d557ab61a0926bb7b592a9b53453b4c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/fivetwentythree/mathaka/releases/download/v#{version}/mathaka-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "36f689a33dfc4fedb78d28c417488705393937bb1f92d3f6b3c64aaf05eba106"
+      sha256 "eaed13d3b3ad51bc0adebbc79d3aec1d4a9c3c1ea396331a80f995fe6b2f9a1f"
     end
   end
 
